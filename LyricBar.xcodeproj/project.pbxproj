@@ -1,0 +1,519 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AB0000000000000000000021 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000011 /* AppDelegate.swift */; };
+		AB0000000000000000000022 /* AppModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000012 /* AppModule.swift */; };
+		AB0000000000000000000023 /* MainWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000013 /* MainWindowController.swift */; };
+		AB0000000000000000000024 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000014 /* MainViewController.swift */; };
+		AB0000000000000000000025 /* PlaylistModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000015 /* PlaylistModule.swift */; };
+		AB0000000000000000000026 /* PlaybackModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000016 /* PlaybackModule.swift */; };
+		AB0000000000000000000027 /* LyricsModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000017 /* LyricsModule.swift */; };
+		AB0000000000000000000028 /* StatusBarModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000018 /* StatusBarModule.swift */; };
+		AB0000000000000000000029 /* MediaCenterModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000019 /* MediaCenterModule.swift */; };
+		AB000000000000000000002A /* SettingsModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001A /* SettingsModule.swift */; };
+		AB000000000000000000002B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001C /* Assets.xcassets */; };
+		AB000000000000000000002C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001E /* Main.storyboard */; };
+		AB0000000000000000000072 /* LyricBar.icns in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000071 /* LyricBar.icns */; };
+		AB0000000000000000000035 /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001F /* Track.swift */; };
+		AB0000000000000000000036 /* ArtworkCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000020 /* ArtworkCache.swift */; };
+		AB0000000000000000000037 /* MusicLibraryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000002D /* MusicLibraryScanner.swift */; };
+		AB0000000000000000000038 /* LRCParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000002E /* LRCParser.swift */; };
+		AB0000000000000000000039 /* MainToolbarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000002F /* MainToolbarController.swift */; };
+		AB000000000000000000003A /* LyricsPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000030 /* LyricsPanelView.swift */; };
+		AB000000000000000000003E /* StatusBarTextFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000003C /* StatusBarTextFormatter.swift */; };
+		AB000000000000000000003F /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000003D /* SettingsWindowController.swift */; };
+		AB0000000000000000000042 /* SystemVolumeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000040 /* SystemVolumeController.swift */; };
+		AB0000000000000000000044 /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000043 /* NowPlayingView.swift */; };
+		AB00000000000000000000A1 /* PlaylistTitleCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB00000000000000000000A2 /* PlaylistTitleCellView.swift */; };
+		AB00000000000000000000A4 /* ImportOptionsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB00000000000000000000A6 /* ImportOptionsSheet.swift */; };
+		AB00000000000000000000A3 /* PlaylistSidebarCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB00000000000000000000A5 /* PlaylistSidebarCellView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AB0000000000000000000010 /* LyricBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LyricBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB0000000000000000000011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AB0000000000000000000012 /* AppModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModule.swift; sourceTree = "<group>"; };
+		AB0000000000000000000013 /* MainWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowController.swift; sourceTree = "<group>"; };
+		AB0000000000000000000014 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		AB0000000000000000000015 /* PlaylistModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistModule.swift; sourceTree = "<group>"; };
+		AB0000000000000000000016 /* PlaybackModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackModule.swift; sourceTree = "<group>"; };
+		AB0000000000000000000017 /* LyricsModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsModule.swift; sourceTree = "<group>"; };
+		AB0000000000000000000018 /* StatusBarModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarModule.swift; sourceTree = "<group>"; };
+		AB0000000000000000000019 /* MediaCenterModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaCenterModule.swift; sourceTree = "<group>"; };
+		AB000000000000000000001A /* SettingsModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModule.swift; sourceTree = "<group>"; };
+		AB000000000000000000001B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AB000000000000000000001C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AB000000000000000000001D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AB0000000000000000000071 /* LyricBar.icns */ = {isa = PBXFileReference; lastKnownFileType = file.icns; path = LyricBar.icns; sourceTree = "<group>"; };
+		AB000000000000000000001F /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		AB0000000000000000000020 /* ArtworkCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkCache.swift; sourceTree = "<group>"; };
+		AB000000000000000000002D /* MusicLibraryScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicLibraryScanner.swift; sourceTree = "<group>"; };
+		AB000000000000000000002E /* LRCParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LRCParser.swift; sourceTree = "<group>"; };
+		AB000000000000000000002F /* MainToolbarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainToolbarController.swift; sourceTree = "<group>"; };
+		AB0000000000000000000030 /* LyricsPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsPanelView.swift; sourceTree = "<group>"; };
+		AB000000000000000000003C /* StatusBarTextFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarTextFormatter.swift; sourceTree = "<group>"; };
+		AB000000000000000000003D /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		AB0000000000000000000040 /* SystemVolumeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVolumeController.swift; sourceTree = "<group>"; };
+		AB0000000000000000000043 /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		AB00000000000000000000A2 /* PlaylistTitleCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistTitleCellView.swift; sourceTree = "<group>"; };
+		AB00000000000000000000A6 /* ImportOptionsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportOptionsSheet.swift; sourceTree = "<group>"; };
+		AB00000000000000000000A5 /* PlaylistSidebarCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistSidebarCellView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AB0000000000000000000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AB0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000004 /* LyricBar */,
+				AB0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000010 /* LyricBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000004 /* LyricBar */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000005 /* App */,
+				AB000000000000000000000E /* Models */,
+				AB0000000000000000000006 /* Modules */,
+				AB0000000000000000000007 /* Resources */,
+				AB000000000000000000001B /* Info.plist */,
+			);
+			path = LyricBar;
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000005 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000011 /* AppDelegate.swift */,
+				AB0000000000000000000012 /* AppModule.swift */,
+				AB0000000000000000000013 /* MainWindowController.swift */,
+				AB0000000000000000000014 /* MainViewController.swift */,
+				AB000000000000000000000F /* UI */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000000E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000001F /* Track.swift */,
+				AB0000000000000000000020 /* ArtworkCache.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000000F /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000002F /* MainToolbarController.swift */,
+				AB0000000000000000000030 /* LyricsPanelView.swift */,
+				AB0000000000000000000043 /* NowPlayingView.swift */,
+				AB00000000000000000000A2 /* PlaylistTitleCellView.swift */,
+				AB00000000000000000000A6 /* ImportOptionsSheet.swift */,
+				AB00000000000000000000A5 /* PlaylistSidebarCellView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000006 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000008 /* Playlist */,
+				AB0000000000000000000009 /* Playback */,
+				AB000000000000000000000A /* Lyrics */,
+				AB000000000000000000000B /* StatusBar */,
+				AB000000000000000000000C /* MediaCenter */,
+				AB000000000000000000000D /* Settings */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000001E /* Main.storyboard */,
+				AB000000000000000000001C /* Assets.xcassets */,
+				AB0000000000000000000071 /* LyricBar.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000008 /* Playlist */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000015 /* PlaylistModule.swift */,
+				AB000000000000000000002D /* MusicLibraryScanner.swift */,
+			);
+			path = Playlist;
+			sourceTree = "<group>";
+		};
+		AB0000000000000000000009 /* Playback */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000016 /* PlaybackModule.swift */,
+				AB0000000000000000000040 /* SystemVolumeController.swift */,
+			);
+			path = Playback;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000000A /* Lyrics */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000017 /* LyricsModule.swift */,
+				AB000000000000000000002E /* LRCParser.swift */,
+			);
+			path = Lyrics;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000000B /* StatusBar */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000018 /* StatusBarModule.swift */,
+				AB000000000000000000003C /* StatusBarTextFormatter.swift */,
+			);
+			path = StatusBar;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000000C /* MediaCenter */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000019 /* MediaCenterModule.swift */,
+			);
+			path = MediaCenter;
+			sourceTree = "<group>";
+		};
+		AB000000000000000000000D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000001A /* SettingsModule.swift */,
+				AB000000000000000000003D /* SettingsWindowController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB0000000000000000000041 /* LyricBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB0000000000000000000052 /* Build configuration list for PBXNativeTarget "LyricBar" */;
+			buildPhases = (
+				AB0000000000000000000031 /* Sources */,
+				AB0000000000000000000032 /* Frameworks */,
+				AB0000000000000000000033 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LyricBar;
+			productName = LyricBar;
+			productReference = AB0000000000000000000010 /* LyricBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AB0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					AB0000000000000000000041 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = AB0000000000000000000051 /* Build configuration list for PBXProject "LyricBar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AB0000000000000000000002;
+			productRefGroup = AB0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB0000000000000000000041 /* LyricBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AB0000000000000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB000000000000000000002C /* Main.storyboard in Resources */,
+				AB000000000000000000002B /* Assets.xcassets in Resources */,
+				AB0000000000000000000072 /* LyricBar.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AB0000000000000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB0000000000000000000021 /* AppDelegate.swift in Sources */,
+				AB0000000000000000000022 /* AppModule.swift in Sources */,
+				AB0000000000000000000023 /* MainWindowController.swift in Sources */,
+				AB0000000000000000000024 /* MainViewController.swift in Sources */,
+				AB0000000000000000000025 /* PlaylistModule.swift in Sources */,
+				AB0000000000000000000026 /* PlaybackModule.swift in Sources */,
+				AB0000000000000000000027 /* LyricsModule.swift in Sources */,
+				AB0000000000000000000028 /* StatusBarModule.swift in Sources */,
+				AB0000000000000000000029 /* MediaCenterModule.swift in Sources */,
+				AB000000000000000000002A /* SettingsModule.swift in Sources */,
+				AB0000000000000000000035 /* Track.swift in Sources */,
+				AB0000000000000000000036 /* ArtworkCache.swift in Sources */,
+				AB0000000000000000000037 /* MusicLibraryScanner.swift in Sources */,
+				AB0000000000000000000038 /* LRCParser.swift in Sources */,
+				AB0000000000000000000039 /* MainToolbarController.swift in Sources */,
+				AB000000000000000000003A /* LyricsPanelView.swift in Sources */,
+				AB000000000000000000003E /* StatusBarTextFormatter.swift in Sources */,
+				AB000000000000000000003F /* SettingsWindowController.swift in Sources */,
+				AB0000000000000000000042 /* SystemVolumeController.swift in Sources */,
+				AB0000000000000000000044 /* NowPlayingView.swift in Sources */,
+				AB00000000000000000000A1 /* PlaylistTitleCellView.swift in Sources */,
+				AB00000000000000000000A4 /* ImportOptionsSheet.swift in Sources */,
+				AB00000000000000000000A3 /* PlaylistSidebarCellView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		AB000000000000000000001E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AB000000000000000000001D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AB0000000000000000000061 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AB0000000000000000000062 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AB0000000000000000000063 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LyricBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.7;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lyricbar.local";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AB0000000000000000000064 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LyricBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.7;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lyricbar.local";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AB0000000000000000000051 /* Build configuration list for PBXProject "LyricBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000061 /* Debug */,
+				AB0000000000000000000062 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB0000000000000000000052 /* Build configuration list for PBXNativeTarget "LyricBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000063 /* Debug */,
+				AB0000000000000000000064 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AB0000000000000000000001 /* Project object */;
+}

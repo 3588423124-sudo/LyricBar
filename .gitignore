@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+build/
+DerivedData/
+*.xcarchive
+*.xcresult
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+timeline.xctimeline
+playground.xcworkspace
+project.xcworkspace/xcuserdata/
+.swiftpm/
+Package.resolved
+
+# Build outputs
+*.app
+*.dmg
+*.pkg
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.hmap
+*.o
+*.a
+*.so
+*.dylib
+*.framework
+*.framework.dSYM
+
+# Archives and profiles
+*.mobileprovision
+*.provisionprofile
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+*~
