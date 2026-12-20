@@ -57,7 +57,7 @@
 ### 方式二：从源码编译
 
 ```bash
-git clone https://github.com/<your-name>/LyricBar.git
+git clone https://github.com/3588423124-sudo/LyricBar.git
 cd LyricBar
 open LyricBar.xcodeproj
 ```
