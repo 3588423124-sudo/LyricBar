@@ -37,7 +37,7 @@
 
 ### 方式一：下载 Release 的 dmg
 
-1. 前往 [Releases](https://github.com/<3588423124-sudo>/LyricBar/releases) 页面。
+1. 前往 [Releases](https://github.com/3588423124-sudo/LyricBar/releases/tag/1) 页面。
 2. 把 `LyricBar.app` 拖入“应用程序”文件夹。
 3. 首次打开时，macOS 可能会因为应用未经过 Apple 公证而拦截。
 
